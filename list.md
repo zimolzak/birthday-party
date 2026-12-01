@@ -24,20 +24,19 @@ possibly daily.
   change to Uncorrected, file type JPG. This is $12 per roll. (I have
   6 rolls to do.)
 
-- Video games for PS5
-    - MLB The Show 25 (or 26 or whatever)
-    - Indiana Jones and the Great Circle (this is supposed to be a great game)
-    - Microsoft Flight Simulator 2024
-    - Gran Turismo 7
-    - Halo: Campaign Evolved
-
-
 - Cotton T-shirt, size large, with **school logo or name** of places
   I've been affiliated with. Keep it simple, such as: just one big MSU
   spartan helmet logo in white on a green shirt, or block letters
   "MICHIGAN STATE" in green on black, *etc.* Background colors: grey,
   black, blue, green, red. (List of schools: MSU, WUStL, Mizzou, SLU,
   Harvard (Medical School), Boston U, Baylor College of Medicine)
+
+- Video games for PS5
+    - MLB The Show 25 (or 26 or whatever)
+    - Indiana Jones and the Great Circle (this is supposed to be a great game)
+    - Microsoft Flight Simulator 2024
+    - Gran Turismo 7
+    - Halo: Campaign Evolved
 
 
 # Medium priority
