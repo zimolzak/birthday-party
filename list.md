@@ -4,7 +4,7 @@ layout: page
 
 # AJZ (not Alex) Wish List
 
-As of November 6, 2026
+As of December 1, 2026
 
 - Go [here](/birthday-party/list-kid.html) for Alex list.
 - Go [here](/birthday-party/list-eam.html) for E.A.M. list.
@@ -24,16 +24,13 @@ possibly daily.
   change to Uncorrected, file type JPG. This is $12 per roll. (I have
   6 rolls to do.)
 
-- **Trip to [Lone Star Flight Museum](https://lonestarflight.org/),**
-  or if you're feeling fancy, a ride in one of their historic
-  airplanes.
-
 - Video games for PS5
     - MLB The Show 25 (or 26 or whatever)
     - Indiana Jones and the Great Circle (this is supposed to be a great game)
     - Microsoft Flight Simulator 2024
     - Gran Turismo 7
     - Halo: Campaign Evolved
+
 
 - Cotton T-shirt, size large, with **school logo or name** of places
   I've been affiliated with. Keep it simple, such as: just one big MSU
@@ -49,6 +46,10 @@ Many of these are fun, but either I don't "need" them, or I would
 use them not that often. I would be very happy to receive any
 of them!
 
+- **Trip to [Lone Star Flight Museum](https://lonestarflight.org/),**
+  or if you're feeling fancy, a ride in one of their historic
+  airplanes.
+
 ## Clothes
 
 - **Short sleeve button-front** shirt, casual, all cotton. Usually
@@ -60,13 +61,13 @@ of them!
   [criquetshirts.com](https://criquetshirts.com), around $90. Size:
   medium.
 
-- **Men's suit.** Could be "gift card situation" (the kind of thing
-  that I would shop for myself but am not sure where)
-
 - Some kind of short sleeve **polo shirt**, *not* all-cotton,
   lightweight. Probably solid color. OK brands: Izod, Under Armour,
   Adidas. The kind I like are often sold as "golf performance wicking
   something something."
+
+- **Men's suit.** Could be "gift card situation" (the kind of thing
+  that I would shop for myself but am not sure where)
 
 ## Radio
 
@@ -103,6 +104,7 @@ of them!
   inflate tires occasionally. I can give you a list of several
   recommended ones, or just like buy one that is for regular,
   non-professional people and not gigantic capacity or pressure.
+  "Pancake" style tank seems reasonable and lightweight.
 
 - Very long tree trimmer. Either a manual type (with a saw and shears,
   plus a rope that you pull), or battery-powered saw-type cutter.
